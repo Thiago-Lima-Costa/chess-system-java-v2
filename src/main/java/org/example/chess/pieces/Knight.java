@@ -4,11 +4,12 @@ import org.example.boardgame.Board;
 import org.example.boardgame.Position;
 import org.example.chess.ChessPiece;
 import org.example.chess.Color;
+import org.example.chess.PieceValue;
 
 public class Knight extends ChessPiece {
 
     public Knight(Board board, Color color) {
-        super(board, color);
+        super(board, color, PieceValue.KNIGHT);
     }
 
     @Override

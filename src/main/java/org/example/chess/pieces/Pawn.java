@@ -5,13 +5,14 @@ import org.example.boardgame.Position;
 import org.example.chess.ChessMatch;
 import org.example.chess.ChessPiece;
 import org.example.chess.Color;
+import org.example.chess.PieceValue;
 
 public class Pawn extends ChessPiece {
 
     private ChessMatch chessMatch;
 
     public Pawn(Board board, Color color, ChessMatch chessMatch) {
-        super(board, color);
+        super(board, color, PieceValue.PAWN);
         this.chessMatch = chessMatch;
     }
 

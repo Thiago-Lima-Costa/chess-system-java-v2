@@ -8,10 +8,12 @@ public abstract class ChessPiece extends Piece {
 
     private Color color;
     private int moveCount;
+    private PieceValue pieceValue;
 
-    public ChessPiece(Board board, Color color) {
+    public ChessPiece(Board board, Color color, PieceValue pieceType) {
         super(board);
         this.color = color;
+        this.pieceValue = pieceValue;
     }
 
     public Color getColor() {
@@ -20,6 +22,14 @@ public abstract class ChessPiece extends Piece {
 
     public int getMoveCount() {
         return moveCount;
+    }
+
+    public int getValue() {
+        return pieceValue.getValue();
+    }
+
+    public PieceValue getPieceType() {
+        return pieceValue;
     }
 
     public void increaseMoveCount() {
